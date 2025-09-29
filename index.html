@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Weather App </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-app">
+        <h1>A Simple Weather App.</h1>
+        <div class="search-row">
+            <input type="text" placeholder="Check weather by City name" id="inputBox"/>
+            <button id="searchBtn">Search</button>
+        </div>
+        <div class="main">
+            <img src="Clouds image.png" id="imgBox">
+            <h2 id="temp">30°C</h2>
+            <h3 id="cityName">Delhi</h3>
+        </div>
+       
+        <div class="row">
+            <div class="col">
+                <img src="wind image.png" alt="">
+                <p id="wind">25km/hr</p>
+                <p>Wind Speed</p>
+            </div>
+            <div class="col">
+                <img src="humidity image.png" alt="">
+                <p id="humidity">70%</p>
+                <p>Humidity</p>
+            </div>
+         </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

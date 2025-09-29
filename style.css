@@ -1,0 +1,126 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background: linear-gradient(150deg,rgb(114, 114, 236),rgb(209, 173, 105));
+}
+.weather-app{
+    margin:30px auto;
+    width:100%;
+    max-width: 500px;
+    padding: 20px 15px;
+    background:linear-gradient(170deg,rgb(238, 198, 198),rgb(199, 241, 227));
+    border-radius: 10px;
+    height: 95vh;
+    box-shadow: 3px 5px 5px rgb(186, 186, 187),-3px -5px 5px rgb(186, 186, 187);
+
+
+}
+.weather-app h1{
+    text-align: center;
+    margin-top: 10px;
+    color: darkred;
+    text-shadow: 4px 3px 4px rgb(184, 184, 9);
+    border-bottom: 2px solid rgb(70, 69, 69);
+    
+}
+.search-row{
+    margin: 30px 0;
+    width:100%;
+    display: flex;
+    gap: 10px;
+    
+}
+.search-row input{
+    width: 70%;
+    padding: 10px;
+    outline: none;
+    border: none;
+    border-radius: 2px;
+    background: transparent;
+    font-size: 20px;
+    color: black;
+    font-weight: 500;
+    border-radius: 6px;
+    
+
+}
+
+.search-row button{
+    border: none;
+    outline: none;
+    background: rgb(4, 4, 162);
+    color:white ;
+    padding: 10px 15px;
+    border-radius: 17px;
+    font-size: 15px;
+    font-weight: bold;
+   
+}
+.search-row button:hover{
+    cursor: pointer;
+    transform: scale(1.04);
+    transition: 0.7s;
+}
+
+
+.main{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+    
+}
+.main img{
+    width: 170px;
+    
+}
+.main h2{
+    margin: 20px 0 10px;
+    font-size: 3em;
+    color: saddlebrown;
+    text-shadow: 3px 2px 4px rgb(220, 202, 47);
+}
+.main h3{
+    font-size: 2.5em;
+    color: rgb(0, 0, 83);
+}
+.errorMessage{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    color: rgb(121, 7, 7);
+    display: none;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 10px;
+    
+}
+
+.col p{
+    font-size: 20px;
+    font-weight: 800;
+    margin: 7px ;
+    font-family: cursive;
+    text-align: center;
+}
+.col img{
+    width: 60px;
+    margin: 20px 0;
+}
+@media (max-width:480px){
+    .weather-app{
+        height: 725px;
+        margin-top: 0px;
+        border-radius: 0px;
+        overflow: hidden;
+    }
+    .search-row input::placeholder{
+        font-size: 4vw;
+    }
+}
